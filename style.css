@@ -1,0 +1,180 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-text: rgb(250, 214, 165);
+    --secondary-text: rgb(74, 56, 44);
+    --bg-color: rgb(77, 88, 99);
+    --accent-color: rgb(255, 191, 0);
+}
+
+h1{
+    color: var(--accent-color);
+}
+
+p{
+    color: var(--primary-text);
+}
+
+label{
+    padding-right: 20%;
+
+    height: 30px;
+
+    color: var(--primary-text);
+    text-align: right;
+}
+
+input{
+    max-width: 350px;
+
+    color: var(--secondary-text);
+    background-color: var(--primary-text);
+}
+
+button{
+    height: 60px;
+    width: 140px;
+    color: var(--accent-color);
+    background-color: var(--bg-color);
+    border: 5px solid var(--accent-color);
+    border-radius: 15px;
+
+    font-size: 1.2em;
+    font-weight:700;
+
+    box-shadow: 0 1px 3px black;
+
+    cursor: pointer;
+}
+
+button:hover{
+    color: var(--secondary-text);
+    background-color: var(--primary-text);
+    transform: translate(1px, 1px);
+
+    box-shadow: none;
+}
+
+a{
+    color: var(--accent-color);
+
+    font-size: 1.2em;
+}
+
+body{
+    position: relative;
+    overflow-x: hidden;
+}
+
+.login-overlay{
+    /* top: 0;
+    left: 0;
+*/
+    width: 100vw;
+    position: absolute;
+}
+
+.row{
+    margin-bottom: 10px;
+}
+
+.login-overlay{
+    display: flex;
+}
+
+.column{
+    height:100dvh;
+}
+
+#left-column{
+    transition-duration: 1s;
+}
+
+.active #left-column{
+    flex-grow: 1;
+    background-color: rgba(77, 88, 99, 0.85);
+}
+
+.inactive #left-column{
+    flex-grow: 5;
+}
+
+#right-column{
+
+    background-color: var(--bg-color);
+
+    border-left: 5px solid black;
+
+    transition-duration: 1s;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.active #right-column{
+    max-width: 50%;
+    min-width: 480px;
+
+    box-shadow: -50px 0 150px 80px rgba(0, 0, 0, 0.70);
+
+    flex-grow: 1;
+}
+
+.inactive #right-column{
+    max-width: 0;
+    flex-grow: 0;
+}
+
+.container{
+    height: 480px;
+    width: 620px;
+
+    perspective: 800px;
+    position: relative;
+    transition: 1s;
+    transform-style: preserve-3d;
+}
+
+.back{
+    transform: rotateY(180deg);
+}
+
+.form-outer-box{
+    margin: 20% auto;
+    padding: 40px;
+    height: 480px;
+    width: 620px;
+
+    border: 5px solid var(--accent-color);
+    border-radius: 30px;
+
+    box-shadow: 0 0 60px black;
+
+    position: absolute;
+
+    backface-visibility: hidden;
+}
+
+.headline-row{
+    margin-bottom: 40px;
+}
+
+.input-row{
+    display: grid;
+    grid-template-columns: 30% 70%;
+}
+
+.btn-row{
+    margin-top: 40px;
+    text-align: center;
+}
+
+.register-row{
+    margin-top: 40px;
+    padding-left: 20%;
+}

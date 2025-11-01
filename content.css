@@ -1,0 +1,14 @@
+.header{
+height: 20lvh;
+background-color: red;
+}
+
+.body{
+height: 60lvh;
+background-color: beige;
+}
+
+.footer{
+height: 20lvh;
+background-color: black;
+}
